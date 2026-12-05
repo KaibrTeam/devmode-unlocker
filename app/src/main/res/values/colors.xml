@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#FF0D0D1A</color>
+    <color name="bg_card">#FF1A1A2E</color>
+    <color name="accent_green">#FF00E676</color>
+    <color name="accent_teal">#FF80CBC4</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="error_red">#FFFF5252</color>
+    <color name="warning_yellow">#FFFFD740</color>
+    <color name="success_green">#FF69F0AE</color>
+</resources>

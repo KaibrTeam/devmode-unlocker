@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DevMode Unlocker</string>
+    <string name="accessibility_service_description">DevMode Unlocker uses this service to automatically navigate TV Settings and enable Developer Options by finding and clicking the Build Number entry. This service ONLY operates when you press the Enable button, ONLY within the Settings app, and stops itself immediately after. No data is collected or transmitted.</string>
+
+    <!-- Device Scan Screen -->
+    <string name="screen_device_scan">Device Information</string>
+    <string name="label_manufacturer">Manufacturer</string>
+    <string name="label_brand">Brand</string>
+    <string name="label_model">Model</string>
+    <string name="label_device">Device</string>
+    <string name="label_android_version">Android Version</string>
+    <string name="label_sdk_level">SDK Level</string>
+    <string name="label_build_display">Build Display</string>
+    <string name="label_dev_options">Developer Options</string>
+    <string name="label_usb_debugging">USB/ADB Debugging</string>
+    <string name="label_enabled">Enabled</string>
+    <string name="label_disabled">Disabled</string>
+    <string name="label_unknown">Unknown</string>
+    <string name="label_matched_profile">Matched Profile</string>
+
+    <!-- Buttons -->
+    <string name="btn_enable_dev_mode">Enable Developer Mode</string>
+    <string name="btn_enable_accessibility">Enable Accessibility Service</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_manual_instructions">Manual Instructions</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_refresh">Refresh Status</string>
+    <string name="btn_enable_usb_debugging">Enable USB Debugging</string>
+
+    <!-- Accessibility Setup -->
+    <string name="title_accessibility_setup">Accessibility Service Required</string>
+    <string name="accessibility_step_1">1. Press the button below to open Accessibility Settings</string>
+    <string name="accessibility_step_2">2. Find \"DevMode Unlocker\" in the list of services</string>
+    <string name="accessibility_step_3">3. Select it and toggle it ON</string>
+    <string name="accessibility_step_4">4. Confirm any permission dialogs</string>
+    <string name="accessibility_step_5">5. Press Back to return to this app</string>
+
+    <!-- Log Messages -->
+    <string name="log_starting">Starting developer mode activation…</string>
+    <string name="log_opening_settings">Opening device settings…</string>
+    <string name="log_searching_build">Searching for Build number entry…</string>
+    <string name="log_found_build">Found Build number row!</string>
+    <string name="log_clicking">Click %1$d/%2$d</string>
+    <string name="log_scroll">Scrolling to find target…</string>
+    <string name="log_dev_enabled">Developer options enabled!</string>
+    <string name="log_dev_already_enabled">Developer options already enabled</string>
+    <string name="log_opening_dev_settings">Opening Developer Options…</string>
+    <string name="log_searching_usb">Searching for USB debugging toggle…</string>
+    <string name="log_usb_enabled">USB debugging enabled!</string>
+    <string name="log_failed">Automation failed. Showing manual instructions.</string>
+    <string name="log_retry">Retrying… (attempt %1$d)</string>
+    <string name="log_pin_prompt">PIN prompt detected — please enter your PIN manually</string>
+    <string name="log_waiting_settings">Waiting for Settings to open…</string>
+    <string name="log_accessibility_not_enabled">Accessibility service not enabled</string>
+    <string name="log_verifying">Verifying developer options status…</string>
+    <string name="log_complete">All done! Developer mode is active.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_note">🔒 Privacy: This app works entirely offline. No data is collected, stored, or transmitted. The accessibility service only activates when you press the button and only operates within the Settings app.</string>
+
+    <!-- Manual Instructions -->
+    <string name="title_manual_instructions">Manual Instructions</string>
+</resources>

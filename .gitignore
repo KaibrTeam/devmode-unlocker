@@ -1,0 +1,17 @@
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+
+# Machine-specific paths
+local.properties
+
+# Signing keys must never be published
+*.jks
+*.keystore
+keystore.properties
+
+# APK files go on the Releases page, not in the code
+*.apk
+*.aab

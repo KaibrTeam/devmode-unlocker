@@ -1,0 +1,220 @@
+{
+  "profiles": [
+    {
+      "id": "sony",
+      "name": "Sony Bravia Android / Google TV",
+      "manufacturers": ["Sony"],
+      "brands": ["Sony"],
+      "modelPatterns": ["BRAVIA", "KD-", "XR-", "XBR-"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Android TV OS build number",
+        "Build",
+        "Build number",
+        "ビルド番号",
+        "Android TV OS のビルド",
+        "Android TV-Betriebssystem-Build",
+        "Compilación del SO Android TV",
+        "Numéro de build"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number",
+        "com.android.settings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Press Home/Settings on Sony remote > Settings (gear icon)\n2. Navigate to System (or Device Preferences) > About\n3. Scroll down to 'Android TV OS build' or 'Build'\n4. Press the Enter/OK button 7 times rapidly\n5. When prompted, enter your TV PIN (if PIN lock is set)\n6. See toast 'You are now a developer!'\n7. Go back > System > Developer options > enable USB Debugging"
+    },
+    {
+      "id": "tcl",
+      "name": "TCL Android / Google TV",
+      "manufacturers": ["TCL", "TTE", "FFALCON"],
+      "brands": ["TCL", "FFALCON"],
+      "modelPatterns": ["BeyondTV", "UnionTV", "TCL"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Android TV OS build number",
+        "Build",
+        "Build number",
+        "Android TV-Betriebssystem-Build",
+        "Compilación del SO Android TV"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Open Settings > System > About\n2. Scroll down to 'Android TV OS build'\n3. Click OK 7 times rapidly\n4. Confirm any screen PIN prompt\n5. See 'You are now a developer!'\n6. Go back to System > Developer Options > enable USB Debugging"
+    },
+    {
+      "id": "hisense",
+      "name": "Hisense Android / Google TV",
+      "manufacturers": ["Hisense", "VIDAA"],
+      "brands": ["Hisense"],
+      "modelPatterns": ["Hisense", "HU", "A6G", "U6G", "U7G", "U8G"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Android TV OS build number",
+        "Build",
+        "Build number"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Open Settings > System (or Device Preferences) > About\n2. Scroll down to 'Android TV OS build' or 'Build'\n3. Click OK 7 times in quick succession\n4. Observe message 'You are now a developer!'\n5. Return to System > Developer options > enable USB Debugging"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi / Mi / Redmi TV",
+      "manufacturers": ["Xiaomi", "Mi"],
+      "brands": ["Xiaomi", "Mi", "Redmi"],
+      "modelPatterns": ["Mi TV", "MI BOX", "MIBOX", "MiTV", "Redmi TV"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Build",
+        "Build number",
+        "MIUI TV version",
+        "MIUI version",
+        "Mi TV build"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Go to TV Settings (gear icon) > Device Preferences > About\n2. (Or if PatchWall: Settings > General Settings > About)\n3. Scroll to 'Android TV OS build' or 'MIUI TV version'\n4. Click OK 7 times rapidly\n5. See 'You are now a developer!'\n6. Go back > Device Preferences > Developer options > enable USB Debugging"
+    },
+    {
+      "id": "philips",
+      "name": "Philips Android TV",
+      "manufacturers": ["Philips", "TPV", "TPVision"],
+      "brands": ["Philips"],
+      "modelPatterns": ["Philips", "TPM", "OLED"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Android TV OS build number",
+        "Build",
+        "Build number"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Press remote Settings gear > Android Settings (or All Settings)\n2. Navigate to Device Preferences (or System) > About\n3. Scroll down to 'Android TV OS build'\n4. Click OK 7 times\n5. Notice 'You are now a developer!'\n6. Go back > Developer options > enable USB Debugging"
+    },
+    {
+      "id": "nvidia_shield",
+      "name": "NVIDIA Shield TV",
+      "manufacturers": ["NVIDIA"],
+      "brands": ["NVIDIA", "SHIELD"],
+      "modelPatterns": ["SHIELD", "foster", "darcy", "mdarcy", "sif"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Build",
+        "Build number",
+        "SHIELD Android TV build"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Open Settings (gear in top right) > Device Preferences > About\n2. Scroll down to 'Build'\n3. Click Select/Center 7 times rapidly\n4. Banner notifies 'You are now a developer!'\n5. Return to Device Preferences > Developer Options\n6. Enable 'USB debugging' and 'Network debugging'"
+    },
+    {
+      "id": "chromecast_gtv",
+      "name": "Chromecast with Google TV",
+      "manufacturers": ["Google"],
+      "brands": ["Google"],
+      "modelPatterns": ["Chromecast", "Sabrina", "Boreal", "Google TV"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Android TV OS build number",
+        "Build",
+        "Build number"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Select profile icon in top right > Settings\n2. Choose System > About\n3. Scroll down to 'Android TV OS build'\n4. Click Center D-pad 7 times rapidly\n5. See 'You are now a developer!'\n6. Return to System > Developer options > toggle USB debugging ON"
+    },
+    {
+      "id": "fire_tv",
+      "name": "Amazon Fire TV / Fire OS",
+      "manufacturers": ["Amazon"],
+      "brands": ["Amazon"],
+      "modelPatterns": ["AFT", "Fire TV", "AFTS", "AFTMM", "AFTKA", "AFTKM", "AFTR"],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.amazon.tv.settings.v2",
+      "targetLabels": [
+        "Fire TV Stick",
+        "Fire TV Stick 4K",
+        "Fire TV Stick 4K Max",
+        "Fire TV Stick Lite",
+        "Fire TV Cube",
+        "Fire TV",
+        "Build Number",
+        "Build",
+        "Serial Number"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "serial_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Go to Settings (gear on far right of home bar) > My Fire TV > About\n2. Highlight your device name (e.g. 'Fire TV Stick 4K' or first row)\n3. Press Select on remote 7 times rapidly until toast appears at bottom\n4. Press Back button > select 'Developer Options' (now visible)\n5. Turn 'ADB Debugging' ON\n6. Turn 'Install unknown apps' ON for your file manager/browser"
+    },
+    {
+      "id": "generic",
+      "name": "Generic Android TV / Box",
+      "manufacturers": [],
+      "brands": [],
+      "modelPatterns": [],
+      "settingsAction": "android.settings.DEVICE_INFO_SETTINGS",
+      "settingsPackage": "com.android.tvsettings",
+      "targetLabels": [
+        "Android TV OS build",
+        "Android TV OS build number",
+        "Build number",
+        "Build",
+        "Build Number",
+        "Software version",
+        "Software Version",
+        "ビルド番号"
+      ],
+      "targetResourceIds": [
+        "build_number",
+        "android:id/build_number",
+        "com.android.tvsettings:id/build_number",
+        "com.android.settings:id/build_number"
+      ],
+      "clickCount": 7,
+      "manualInstructions": "1. Go to Settings > System (or Device Preferences) > About\n2. Scroll down to find 'Build' or 'Build number' or 'Android TV OS build'\n3. Click OK/Select 7 times rapidly\n4. Look for 'You are now a developer!' notification\n5. Go back to System/Device Preferences > Developer Options\n6. Enable 'USB debugging'"
+    }
+  ]
+}

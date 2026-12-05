@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DevModeUnlocker" parent="@style/Theme.Leanback">
+        <item name="android:colorPrimary">#00E676</item>
+        <item name="android:colorPrimaryDark">#0D0D1A</item>
+        <item name="android:colorAccent">#00E676</item>
+        <item name="android:windowBackground">#0D0D1A</item>
+    </style>
+</resources>

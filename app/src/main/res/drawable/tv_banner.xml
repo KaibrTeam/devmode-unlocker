@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Background -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M0,0h320v180H0z" />
+    <!-- Accent bar top -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M0,0h320v6H0z" />
+    <!-- Gear icon (simplified) -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M160,55 L165,58 L168,53 L172,56 L170,61 L175,63 L175,68 L170,70 L172,75 L168,78 L165,73 L160,76 L155,73 L152,78 L148,75 L150,70 L145,68 L145,63 L150,61 L148,56 L152,53 L155,58 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M160,61 A5,5 0 1,0 160,71 A5,5 0 1,0 160,61 Z" />
+    <!-- DEV text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M105,100 L105,125 L115,125 A12.5,12.5 0 0,0 115,100 Z M110,105 L113,105 A7.5,7.5 0 0,1 113,120 L110,120 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,100 L130,125 L150,125 L150,120 L135,120 L135,115 L148,115 L148,110 L135,110 L135,105 L150,105 L150,100 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M155,100 L168,125 L173,125 L186,100 L180,100 L170.5,120 L161,100 Z" />
+    <!-- "MODE UNLOCKER" subtitle -->
+    <path
+        android:fillColor="#80CBC4"
+        android:pathData="M95,132 L95,145 L100,132 L105,145 L105,132 L107,132 L107,147 L103,147 L100,138 L97,147 L93,147 L93,132 Z" />
+    <!-- Accent bar bottom -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M0,174h320v6H0z" />
+</vector>
